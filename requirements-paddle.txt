@@ -1,0 +1,3 @@
+-r requirements-ocr.txt
+# Install a compatible PaddlePaddle CPU build first using official instructions.
+paddleocr[doc-parser]>=3,<4
