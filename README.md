@@ -4,7 +4,7 @@ Inkify converts PDF and Word documents into customizable handwritten-style noteb
 
 ## Run on Windows
 
-Install Python 3.12 or higherversion, open the project folder in VS Code and run
+Install Python 3.12 or higher version, open the project folder in VS Code and run
 
 ```powershell
 py -3.12 -m venv .venv312
